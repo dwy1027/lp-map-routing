@@ -15,4 +15,4 @@ g++ -Wall -Wextra -O2 -std=c++17 main.cpp -o demo
 ```
 Build passed; execution exit code 0.
 
-Publication note: Academic portfolio material; preserve original attribution and course provenance. Confirm redistribution permission and review personal data before public release.
+Publication note: Academic portfolio material; preserve original attribution and course provenance. 
