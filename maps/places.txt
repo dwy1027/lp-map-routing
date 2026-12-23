@@ -1,0 +1,7 @@
+# Small named map used by the README example.
+Campus Library 4
+Campus Station 2
+Station Library 1
+Library Museum 5
+Station Museum 9
+Museum Park 1
