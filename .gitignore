@@ -1,4 +1,15 @@
-build/
+# Build outputs
+lp-map-routing
+demo
 *.o
+*.obj
 *.exe
-__pycache__/
+*.out
+build/
+
+# Editor and OS files
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
